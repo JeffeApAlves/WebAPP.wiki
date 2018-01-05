@@ -1,7 +1,4 @@
-# ******************************************************************
 # 1. Ambiente virtual Python (virtualenvwrapper)
-# ******************************************************************
-
     1.1 Instalar a ferramenta de gerenciamento de ambieentes python
     sudo pip install virtualenvwrapper
 
@@ -35,18 +32,14 @@ Referencias:
     https://stackoverflow.com/questions/16123459/virtualenvwrapper-and-python-3
 
 
-******************************************************************
-2. Framework web (Django)
-******************************************************************
+#2. Framework web (Django)
 
     2.1 pip install -r requerements.txt + pgAdmin4 (instalado separado, pois nao esta no repositorio)
 
     2.2. python /home/jefferson/WebAPP/GoodsTracker/manage.py runserver 192.168.42.1:8010
 
 
-******************************************************************
-3. Instalacao ferramenta de adm do banco de dados(Postfres)
-******************************************************************
+#3. Instalacao ferramenta de adm do banco de dados(Postfres)
 
     3.1 Configuração
 
@@ -55,9 +48,7 @@ Referencias:
     3.2 Rodando a ferramenta de gerenciamento 
     python ../env/lib/python3.6/site-packages/pgadmin4/pgAdmin4.py
 
-******************************************************************
-4. Banco de dados (postgres)
-******************************************************************
+#4. Banco de dados (postgres)
 
     4.1 Verificar banco
         psql -h HOST -U USUARIODOBANCO -W
@@ -79,15 +70,11 @@ Referencias:
 
     4.4 nano /var/log/postgresql/postgresql-9.6-main.log
 
-******************************************************************
-5. Broker (RabbitMQ)
-******************************************************************
+#5. Broker (RabbitMQ)
 
     5.1 Erlang
 
-******************************************************************
-6. Identificação/autorização (LDAP)
-******************************************************************
+#6. Identificação/autorização (LDAP)
     Autenticação e politica de acesso
 
     sudo nano /etc/phpldapadmin/config.php
@@ -97,9 +84,7 @@ Referencias:
 
     colocando no final 'Include /etc/phpmyadmin/apache.conf'
 
-******************************************************************
-7. Ntopng
-******************************************************************
+#7. Ntopng
 
 7.1 Apagar senha
 
@@ -111,9 +96,7 @@ Referencias:
     redis-cli SET user.admin.password ea847988ba59727dbf4e34ee75726dc3
 
 
-******************************************************************
-8. DHCP (isc-dhcp-server)
-******************************************************************
+#8. DHCP (isc-dhcp-server)
 
     sudo nano /etc/dhcpcd.conf
 
