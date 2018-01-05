@@ -6,30 +6,6 @@
         pip install daphne
 
 ******************************************************************
-# 13. Nginx
-******************************************************************
-
-    13.1 Instalacao:
-            sudo aptitude install nginx
-
-    coletar do projeto os arquivos estaticos para que o nginx possa servi-lo
-        python manage.py collectstatic
-
-    Configuracao nginx
-        sudo nano /etc/nginx/sites-available/gtracker.conf
-        Colocar um link simbolico em sites-enable para rodar o site 
-
-    Usando o arquivo ja existente
-        sudo nano /lib/systemd/system/nginx.service
-
-    Script de inicialização
-        sudo nano /var/www/gTracker/gtracker_start.sh
-
-    ?????
-    Recarregar o servicos
-        sudo systemctl daemon-reload
-
-******************************************************************
 # 15. Gerenciamento de servicos
 ******************************************************************
 
@@ -48,31 +24,4 @@
 
     15.5 servicos
         ps axf
-
-
-
-******************************************************************
-# 18. gunicorn ou uwsgi
-
-******************************************************************
-
-    pip install gunicorn
-
-    Criação do script de incialização da WebAPP
-
-    sudo nano /var/www/gtracker/app_start.sh
-
-    kill -HUP sudo kill -HUP `cat /tmp/web_django.pid`
-
-Referencias:
-    http://michal.karzynski.pl/blog/2013/06/09/django-nginx-gunicorn-virtualenv-supervisor/
-    http://tutos.readthedocs.io/en/latest/source/ndg.html
-    http://pythonclub.com.br/configurando-um-servidor-de-producao-para-aplicacoes-python.html
-    http://docs.gunicorn.org/en/latest/run.html
-    https://www.youtube.com/watch?v=G1U6rQa8x1s
-    http://uwsgi-docs.readthedocs.io/en/latest/Nginx.html
-
-
-
-
 
