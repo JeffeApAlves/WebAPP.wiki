@@ -1,7 +1,7 @@
 # 1. Ambiente virtual Python (virtualenvwrapper)
 
     1.1 Instalar a ferramenta de gerenciamento de ambieentes python
-    sudo pip install virtualenvwrapper
+    `sudo pip install virtualenvwrapper`
 
     1.2. Adiciona o path de repositorios de ambientes
     echo source /usr/local/bin/virtualenvwrapper.sh >> ~/.bashrc
