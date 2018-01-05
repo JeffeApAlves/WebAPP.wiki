@@ -244,10 +244,4 @@ Referencias:
         192.168.42.1:5432                                                   gtracker-data
         192.168.42.1/phpldapadmin/                                          Adm LDAP
 
-******************************************************************
-# 26 JOSM
-******************************************************************
-
-    26.1 Instalação editor de java OSM editor
-    https://josm.openstreetmap.de/wiki/Download
 
