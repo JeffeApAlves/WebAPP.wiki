@@ -1,4 +1,4 @@
-# Instalação
+# Instalação do Supervisor
 
 `sudo apt-get install supervisor`
 
