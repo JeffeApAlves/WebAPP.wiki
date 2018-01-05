@@ -1,6 +1,4 @@
-# 8. DHCP (isc-dhcp-server)
 
-    sudo nano /etc/dhcpcd.conf
 
 ******************************************************************
 # 9. Access point (hostapd)
