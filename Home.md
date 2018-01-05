@@ -1,7 +1,3 @@
-# 5. Broker (RabbitMQ)
-
-    5.1 Erlang
-
 # 6. Identificação/autorização (LDAP)
 
     Autenticação e politica de acesso
