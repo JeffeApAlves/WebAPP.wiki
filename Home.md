@@ -1,18 +1,3 @@
-# 2. Framework web (Django)
-
-2.1 Instalação dos pacotes
-
-`pip install -r requerements.txt`
-
-Instalado separado, pois não esta no repositório
-
-pgAdmin4
-
-2.2 Rodando a aplicação
- 
-`<WORK_SPACE>/WebAPP/GoodsTracker/manage.py runserver <IP_SERVER>`
-
-
 # 3. Instalacao ferramenta de adm do banco de dados(Postfres)
 
     3.1 Configuração
