@@ -1,3 +1,9 @@
+# Instalação
+
+`sudo apt-get install supervisor`
+
+# Configuração 
+
 Editar arquivo 
 
 `nano /etc/supervisor/supervisord.conf,`
@@ -6,7 +12,7 @@ Excluir comentário da linha
 
 `files = /etc/supervisor/conf.d/*.conf`
 
-Obs: Um segundo include feito apos essa linha provocou o nao aparecimento dos apps disponiveis
+Obs: Um segundo include feito após essa linha provocou o não aparecimento dos apps disponíveis
 
 Criar o arquivo de  Configuração 
 
@@ -29,3 +35,24 @@ Onde
 nome_do_process: nome do processo criado
 
 cmd: Possíveis => status | stop | start | restart`
+
+# Gerenciador de serviços
+
+[Inicilizando serviços](http://www.bosontreinamentos.com.br/linux/16-inicializacao-init-runlevels-init-d-inittab-e-telinit-linux/)
+
+Para visualizar o nome do serviço instalar da
+
+`sudo aptitude install python-dev`
+
+`pip install setproctitle`
+
+
+15.1 utilitário visualizar servicos  
+
+Verifica o status de um serviço
+
+`sudo service postgresql status/start/stop/restart`
+
+Lista servicos
+
+`ps axf`
