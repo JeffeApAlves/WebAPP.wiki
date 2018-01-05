@@ -5,6 +5,7 @@ O toolchain possui um gdb client
 ## Instalação e configuração do toolchains
 
 ### 1. Instalação do SDK esp-idf
+Clonar o repositório oficial
 
 `git clone https://github.com/espressif/esp-idf.git`
 
