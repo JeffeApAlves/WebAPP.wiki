@@ -141,34 +141,6 @@ Referencias:
     http://uwsgi-docs.readthedocs.io/en/latest/Nginx.html
 
 ******************************************************************
-# 19 .IDES e editores 
-******************************************************************
-    
-    19.1 Editores 
-    VS Code for linux, nano
-    
-    19.2 IDEs
-    MCUXPresso,Eclipse
-
-******************************************************************
-20. OpenOCD
-******************************************************************
-
-    Server para clientes gdb. Rodando na raspberry pi 0, transformandoa em uma adapter jtag.
-    É possivel configurar a interface de uso. no caso foi configurado de forma a utilizar o GPIOS da própria rb.
-
-    20.1. Configuração openocd: 
-          http://esp-idf.readthedocs.io/en/latest/api-guides/jtag-debugging/tips-and-quirks.html#jtag-debugging-tip-openocd-configure-target
-
-
-    20.1. Configurar a interface
-     5.1 O arquivo de configuração da interface se enontra na rasp em /usr/local/share/openocd/scripts/interface/raspberrypi-native.cfg
-        Configurar:
-           bcm2835gpio_trst_num 7
-           adapter_khz 20000
-
-******************************************************************
-
 ******************************************************************
 # 23. SUMO
 
