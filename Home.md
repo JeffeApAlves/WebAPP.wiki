@@ -1,4 +1,4 @@
-1. # Ambiente virtual Python (virtualenvwrapper)
+# 1. Ambiente virtual Python (virtualenvwrapper)
 
     1.1 Instalar a ferramenta de gerenciamento de ambieentes python
     sudo pip install virtualenvwrapper
@@ -71,11 +71,12 @@ Referencias:
 
     4.4 nano /var/log/postgresql/postgresql-9.6-main.log
 
-#5. Broker (RabbitMQ)
+# 5. Broker (RabbitMQ)
 
     5.1 Erlang
 
-#6. Identificação/autorização (LDAP)
+# 6. Identificação/autorização (LDAP)
+
     Autenticação e politica de acesso
 
     sudo nano /etc/phpldapadmin/config.php
@@ -85,7 +86,7 @@ Referencias:
 
     colocando no final 'Include /etc/phpmyadmin/apache.conf'
 
-#7. Ntopng
+# 7. Ntopng
 
 7.1 Apagar senha
 
@@ -97,12 +98,12 @@ Referencias:
     redis-cli SET user.admin.password ea847988ba59727dbf4e34ee75726dc3
 
 
-#8. DHCP (isc-dhcp-server)
+# 8. DHCP (isc-dhcp-server)
 
     sudo nano /etc/dhcpcd.conf
 
 ******************************************************************
-9. Access point (hostapd)
+# 9. Access point (hostapd)
 ******************************************************************
 
     9.1 sudo nano /etc/hostapd/hostapd.conf
@@ -114,7 +115,7 @@ Referencias:
 
 
 ******************************************************************
-10. DNS
+# 10. DNS
 ******************************************************************
 
 Testando DNS
@@ -124,7 +125,7 @@ Testando DNS
     execução: namebench
 
 ******************************************************************
-11. Firewall (iptables)
+# 11. Firewall (iptables)
 ******************************************************************
 
     11.1 Regras
@@ -146,14 +147,14 @@ Testando DNS
         sudo sh -c "iptables-save > /etc/iptables.ipv4.nat"
 
 ******************************************************************
-12. Daphne
+# 12. Daphne
 ******************************************************************
 
     13.1 Instalacao:
         pip install daphne
 
 ******************************************************************
-13. Nginx
+# 13. Nginx
 ******************************************************************
 
     13.1 Instalacao:
@@ -177,7 +178,7 @@ Testando DNS
         sudo systemctl daemon-reload
 
 ******************************************************************
-14. Supervisor
+# 14. Supervisor
 ******************************************************************
 
     Editar arquivo /etc/supervisor/supervisord.conf,
@@ -198,7 +199,7 @@ Testando DNS
     sudo supervisorctl <cmd> <app> cmd = status | stop | start | restart
 
 ******************************************************************
-15. Gerenciamento de servicos
+# 15. Gerenciamento de servicos
 ******************************************************************
 
     Para visualizar o nome da
@@ -218,7 +219,7 @@ Testando DNS
         ps axf
 
 ******************************************************************
-16. Verificação de portas 
+# 16. Verificação de portas 
 ******************************************************************
 
     16.1. Verifica quais portas estão escutando
@@ -235,7 +236,7 @@ Testando DNS
         ss -tnlp 
 
 ******************************************************************
-17. Usuario/grupo da aplicação
+# 17. Usuario/grupo da aplicação
 ******************************************************************
 
     sudo groupadd --system webapps
@@ -245,7 +246,7 @@ Testando DNS
     sudo chmod -R g+w /var/www/gtracker
 
 ******************************************************************
-18. gunicorn ou uwsgi
+# 18. gunicorn ou uwsgi
 
 ******************************************************************
 
@@ -266,7 +267,7 @@ Referencias:
     http://uwsgi-docs.readthedocs.io/en/latest/Nginx.html
 
 ******************************************************************
-19 .IDES e editores 
+# 19 .IDES e editores 
 ******************************************************************
     
     19.1 Editores 
@@ -297,7 +298,7 @@ Referencias:
        export IDF_PATH=~/esp/esp-idf
 
 ******************************************************************
-21. ESP32
+# 21. ESP32
 ******************************************************************
 
     O toolchain possui um gdb client 
@@ -314,11 +315,11 @@ Referencias:
         https://esp-idf.readthedocs.io/en/v2.0/linux-setup.html
 
 ******************************************************************
-22. FreeRTOS
+# 22. FreeRTOS
 ******************************************************************
 
 ******************************************************************
-23. SUMO
+# 23. SUMO
 
     23.1 tools
     Adionar a variavel de ambiente SUMO_HOME = path do sumo
@@ -335,7 +336,7 @@ Referencias:
 ******************************************************************
 
 ******************************************************************
-24. omnet++
+# 24. omnet++
 ******************************************************************
 
     24.1 Instalação
@@ -345,7 +346,7 @@ Referencias:
     omnetpp
 
 ******************************************************************
-25. Rede
+# 25. Rede
 ******************************************************************
 
     23.1 Teste de DNS
@@ -367,19 +368,19 @@ Referencias:
         192.168.42.1/phpldapadmin/                                          Adm LDAP
 
 ******************************************************************
-26 JOSM
+# 26 JOSM
 ******************************************************************
 
     26.1 Instalação editor de java OSM editor
     https://josm.openstreetmap.de/wiki/Download
 
 ******************************************************************
-27. Misc
+# 27. Misc
 ******************************************************************
 
     27.1 mc -File explorer para linux na linha de comando:
 
-28. OpenMapStreet
+# 28. OpenMapStreet
 
     Base cartografica aberta onde é possivel exportar um xml no formato osm. Esse arquivo é usado como entrada para o netconvert. 
     Obtendo como sáida um xml(net.xml) no formato sumo
