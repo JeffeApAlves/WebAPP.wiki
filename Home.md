@@ -1,43 +1,60 @@
 # 1. Ambiente virtual Python (virtualenvwrapper)
 
-    1.1 Instalar a ferramenta de gerenciamento de ambieentes python
-    `sudo pip install virtualenvwrapper`
+1.1 Instalar a ferramenta de gerenciamento de ambientes Python
 
-    1.2. Adiciona o path de repositorios de ambientes
-    echo source /usr/local/bin/virtualenvwrapper.sh >> ~/.bashrc
+`sudo pip install virtualenvwrapper`
 
-    1.3. Cria repositorio de ambientes
+1.2. Adiciona o path de repositorios de ambientes
 
-    mkdir ~/.virtualenvs
+`echo source /usr/local/bin/virtualenvwrapper.sh >> ~/.bashrc`
 
-    1.4 Cria e configura a variavel de ambiente 
-    echo 'export WORKON_HOME=$HOME/.virtualenvs' >> ~/.bashrc && . ~/.bashrc
+1.3. Cria repositorio de ambientes
 
-    1.5. Descobre a path da versao que se deseja
-    which pythonXX-->saida e a path
+`mkdir ~/.virtualenvs`
 
-    1.6 Cria o ambiente
-    mkvirtualenv --python=path nameOfEnvironment
-    lsvirtualenv - lista os ambientes 
-    rmvirtualenv  - remove ambiente
-    cpvirtualenv copia
+1.4 Cria e configura a variavel de ambiente 
 
-    1. 7.Ativa o ambiente
-    workon nome_ambiente
+`echo 'export WORKON_HOME=$HOME/.virtualenvs' >> ~/.bashrc && . ~/.bashrc`
 
-    1.8.Python 2.7 (Qunado necessaŕio)
-    Selecionar atraves do sudo update-alternatives --config python
+1.5. Descobre a path da versao que se deseja
+    
+`which pythonXX-->saida e a path`
+
+1.6 Cria,lista,remove e copia o ambiente
+
+`mkvirtualenv --python=path nameOfEnvironment`
+
+`lsvirtualenv` 
+`rmvirtualenv`
+`cpvirtualenv`
+
+1. 7.Ativa o ambiente
+`workon nome_ambiente`
+
+1.8.Python 2.7 (Qunado necessaŕio)
+Selecionar atraves do 
+`sudo update-alternatives --config python`
 
 Referencias: 
-    https://pt.stackoverflow.com/questions/52/como-usar-o-virtualenv-para-gerenciar-as-depend%C3%AAncias-duma-aplica%C3%A7%C3%A3o-python
-    https://stackoverflow.com/questions/16123459/virtualenvwrapper-and-python-3
+
+[Uso virtualenv](https://pt.stackoverflow.com/questions/52/como-usar-o-virtualenv-para-gerenciar-as-depend%C3%AAncias-duma-aplica%C3%A7%C3%A3o-python)
+
+[Uso virtualenv](https://stackoverflow.com/questions/16123459/virtualenvwrapper-and-python-3)
 
 
 # 2. Framework web (Django)
 
-    2.1 pip install -r requerements.txt + pgAdmin4 (instalado separado, pois nao esta no repositorio)
+2.1 Instalação dos pacotes
 
-    2.2. python /home/jefferson/WebAPP/GoodsTracker/manage.py runserver 192.168.42.1:8010
+`pip install -r requerements.txt`
+
+Instalado separado, pois não esta no repositório
+
+pgAdmin4
+
+2.2 Rodando a aplicação
+ 
+`<WORK_SPACE>/WebAPP/GoodsTracker/manage.py runserver <IP_SERVER>`
 
 
 # 3. Instalacao ferramenta de adm do banco de dados(Postfres)
