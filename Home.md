@@ -67,16 +67,6 @@
         ss -tnlp 
 
 ******************************************************************
-# 17. Usuario/grupo da aplicação
-******************************************************************
-
-    sudo groupadd --system webapps
-    sudo useradd --system --gid webapps --shell /bin/bash gtracker
-    sudo usermod -a -G users gtracker
-    sudo chown -R gtracker:users /var/www/gtracker/
-    sudo chmod -R g+w /var/www/gtracker
-
-******************************************************************
 # 18. gunicorn ou uwsgi
 
 ******************************************************************
