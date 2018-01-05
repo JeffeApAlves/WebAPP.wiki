@@ -1,15 +1,3 @@
-# 7. Ntopng
-
-7.1 Apagar senha
-
-    Teste
-    redis-cli ping
-
-    echo -n "opensesame" | md5sum 
-
-    redis-cli SET user.admin.password ea847988ba59727dbf4e34ee75726dc3
-
-
 # 8. DHCP (isc-dhcp-server)
 
     sudo nano /etc/dhcpcd.conf
