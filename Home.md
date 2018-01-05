@@ -198,25 +198,6 @@ Referencias:
        export IDF_PATH=~/esp/esp-idf
 
 ******************************************************************
-# 21. ESP32
-******************************************************************
-
-    O toolchain possui um gdb client 
-
-    21.1. Instalação e configuração do toolchains
-
-    21.2. Instalação do SDK
-        Espressif idf-esp
-        git clone https://github.com/espressif/esp-idf.git
-          
-    B) Paths do git e toolchains e comandos estão baseados nesse documento: 
-        http://esp-idf.readthedocs.io/en/latest/get-started/
-    C) Configuração toolchain
-        https://esp-idf.readthedocs.io/en/v2.0/linux-setup.html
-
-******************************************************************
-# 22. FreeRTOS
-******************************************************************
 
 ******************************************************************
 # 23. SUMO
