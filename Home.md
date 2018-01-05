@@ -1,4 +1,5 @@
-# 1. Ambiente virtual Python (virtualenvwrapper)
+1. # Ambiente virtual Python (virtualenvwrapper)
+
     1.1 Instalar a ferramenta de gerenciamento de ambieentes python
     sudo pip install virtualenvwrapper
 
@@ -39,7 +40,7 @@ Referencias:
     2.2. python /home/jefferson/WebAPP/GoodsTracker/manage.py runserver 192.168.42.1:8010
 
 
-#3. Instalacao ferramenta de adm do banco de dados(Postfres)
+# 3. Instalacao ferramenta de adm do banco de dados(Postfres)
 
     3.1 Configuração
 
@@ -48,7 +49,7 @@ Referencias:
     3.2 Rodando a ferramenta de gerenciamento 
     python ../env/lib/python3.6/site-packages/pgadmin4/pgAdmin4.py
 
-#4. Banco de dados (postgres)
+# 4. Banco de dados (postgres)
 
     4.1 Verificar banco
         psql -h HOST -U USUARIODOBANCO -W
