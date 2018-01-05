@@ -193,10 +193,6 @@ Referencias:
            bcm2835gpio_trst_num 7
            adapter_khz 20000
 
-    20.2 As variaveis de ambinete serao colocadas no arquivo ~/.profile
-       export PATH=$PATH:$HOME/esp/xtensa-esp32-elf/bin
-       export IDF_PATH=~/esp/esp-idf
-
 ******************************************************************
 
 ******************************************************************
