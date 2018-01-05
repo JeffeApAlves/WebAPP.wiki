@@ -5,13 +5,13 @@ O toolchain possui um gdb client
 ## Instalação e configuração do toolchains
 
 ### 1. Instalação do SDK esp-idf
-Clonar o repositório oficial
+1. Clonar o repositório oficial e os submodulos
 
-`git clone https://github.com/espressif/esp-idf.git`
+2. Adicionar no ,bashrc a variável de ambiente IDF_PATH apontando para o bin do repositório clonado 
 
-Adicionar no bashrc a variável de ambiente IDF_PATH apontando para o bin do repositório clonado 
-          
+`export PATH=$PATH:$HOME/esp/xtensa-esp32-elf/bin`
+`export IDF_PATH=~/esp/esp-idf`
+
 [Manual de instalação e configuração](http://esp-idf.readthedocs.io/en/latest/get-started/)
         
 [Configuração toolchain](https://esp-idf.readthedocs.io/en/v2.0/linux-setup.html)    
-
