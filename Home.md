@@ -32,7 +32,7 @@ Referencias:
     https://stackoverflow.com/questions/16123459/virtualenvwrapper-and-python-3
 
 
-#2. Framework web (Django)
+# 2. Framework web (Django)
 
     2.1 pip install -r requerements.txt + pgAdmin4 (instalado separado, pois nao esta no repositorio)
 
