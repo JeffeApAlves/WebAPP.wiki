@@ -49,22 +49,7 @@
     15.5 servicos
         ps axf
 
-******************************************************************
-# 16. Verificação de portas 
-******************************************************************
 
-    16.1. Verifica quais portas estão escutando
-        netstat -atp tcp | grep -i "listen"
-
-
-    16.2 lista  quem esta usando a porta
-        sudo fuser 80/tcp
-
-    16.3 Verifica as portas
-        sudo nmap 192.168.42.1
-
-    16.4
-        ss -tnlp 
 
 ******************************************************************
 # 18. gunicorn ou uwsgi
