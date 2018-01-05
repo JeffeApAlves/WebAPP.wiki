@@ -1,26 +1,4 @@
 ******************************************************************
-# 11. Firewall (iptables)
-******************************************************************
-
-    11.1 Regras
-
-        Regras para o Acess point    
-        sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
-        sudo iptables -A FORWARD -i eth0 -o wlan0 -m state --state RELATED,ESTABLISHED -j ACCEPT
-        sudo iptables -A FORWARD -i wlan0 -o eth0 -j ACCEPT
-
-        Regras para o postgres
-        sudo iptables -A INPUT -p tcp -s 0/0 --sport 1024:65535 -d 192.168.42.1  --dport 5432 -m state --state NEW,ESTABLISHED -j ACCEPT
-        sudo iptables -A OUTPUT -p tcp -s 192.168.42.1 --sport 5432 -d 0/0 --dport 1024:65535 -m state --state ESTABLISHED -j ACCEPT
-
-    11.2 Verificando
-        sudo iptables -t nat -S
-        sudo iptables -S
-
-    11.3 Salvando 
-        sudo sh -c "iptables-save > /etc/iptables.ipv4.nat"
-
-******************************************************************
 # 12. Daphne
 ******************************************************************
 
@@ -50,27 +28,6 @@
     ?????
     Recarregar o servicos
         sudo systemctl daemon-reload
-
-******************************************************************
-# 14. Supervisor
-******************************************************************
-
-    Editar arquivo /etc/supervisor/supervisord.conf,
-    Excluir comentario da linha 
-    files = /etc/supervisor/conf.d/*.conf
-    Obs: Um segundo include feito apos essa linha provocou o nao aparecimento dos apps disponiveis
-
-    Criar o arquivo de  Configuração 
-    sudo nano  /etc/supervisor/conf.d/gtracker.conf
-    sudo nano  /etc/supervisor/conf.d/daphne.conf
-
-
-    Verifica os arquivos conf e start com as novas configurações
-    sudo supervisorctl reread
-    sudo supervisorctl update
-
-    Comando possiveis
-    sudo supervisorctl <cmd> <app> cmd = status | stop | start | restart
 
 ******************************************************************
 # 15. Gerenciamento de servicos
