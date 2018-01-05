@@ -255,8 +255,3 @@ Referencias:
     26.1 Instalação editor de java OSM editor
     https://josm.openstreetmap.de/wiki/Download
 
-******************************************************************
-# 27. Misc
-******************************************************************
-
-    27.1 mc -File explorer para linux na linha de comando:
