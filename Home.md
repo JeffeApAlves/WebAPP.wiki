@@ -97,23 +97,6 @@ Referencias:
     https://www.youtube.com/watch?v=G1U6rQa8x1s
     http://uwsgi-docs.readthedocs.io/en/latest/Nginx.html
 
-******************************************************************
-******************************************************************
-# 23. SUMO
-
-    23.1 tools
-    Adionar a variavel de ambiente SUMO_HOME = path do sumo
-
-    23.2    Tools
-    osmBuild.py - executa o netconver e o polyconvert
-    osmGet - download do map
-    sumo-gui execução a simulação com o modo gráfico habilitado
-    sumo simulação sem o modo gráfico
-    netconvert converte mapas(osm,...) para o formato sumo
-    polyconvert converte os poligonos do mapa para o formato sumo
-    netedt -  editor de net.xml (formato sumo)
-
-******************************************************************
 
 ******************************************************************
 # 25. Rede
