@@ -1,6 +1,6 @@
 # 21. ESP32
 
-O toolchain possui um gdb client 
+O toolchain possui um gdb client que pode ser usado com o OpenOCD para debug.
 
 ## Instalação e configuração do toolchains
 
